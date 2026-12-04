@@ -1,0 +1,57 @@
+
+=== qwen2.5-0.5b_4bit ===
+fp16  16-bit  49.66%  (n = 1319)
+rtn    4-bit  28.58%  (n = 1319)
+awq  4-bit S1: 33.94 ± 1.83  (draws: 3)
+awq  4-bit S2: 31.42 ± 0.72  (draws: 3)
+awq  4-bit S3: 32.70 ± 0.96  (draws: 3)
+awq  4-bit S4: 32.90 ± 0.88  (draws: 3)
+gptq 4-bit S1: 29.24 ± 1.03  (draws: 3)
+gptq 4-bit S2: 40.31 ± 0.72  (draws: 3)
+gptq 4-bit S3: 43.19 ± 1.22  (draws: 3)
+gptq 4-bit S4: 42.96 ± 0.81  (draws: 3)
+gptq 4-bit S2 − S1: +11.07
+gptq 4-bit S3 − S1: +13.95
+gptq 4-bit S4 − S1: +13.72
+gptq 4-bit S3 − S4 by draw [1.29, -0.08, -0.53]: mean +0.23, 95% CI (-2.13, +2.58)
+awq  4-bit S2 − S1: -2.52
+awq  4-bit S3 − S1: -1.24
+awq  4-bit S4 − S1: -1.03
+awq  4-bit S3 − S4 by draw [0.08, -0.38, -0.31]: mean -0.20, 95% CI (-0.82, +0.41)
+
+=== qwen2.5-1.5b_3bit ===
+awq  3-bit S1: 31.00  (draws: 1)
+awq  3-bit S2: 33.80  (draws: 1)
+awq  3-bit S3: 35.00  (draws: 1)
+awq  3-bit S4: 33.00  (draws: 1)
+gptq 3-bit S1: 10.40  (draws: 1)
+gptq 3-bit S2: 40.20  (draws: 1)
+gptq 3-bit S3: 45.00 ± 4.24  (draws: 5)
+gptq 3-bit S4: 44.36 ± 3.64  (draws: 5)
+gptq 3-bit S2 − S1: +29.80
+gptq 3-bit S3 − S1: +34.60
+gptq 3-bit S4 − S1: +33.96
+gptq 3-bit S3 − S4 by draw [-6.0, 2.8, 4.8, -3.0, 4.6]: mean +0.64, 95% CI (-5.41, +6.69)
+awq  3-bit S2 − S1: +2.80
+awq  3-bit S3 − S1: +4.00
+awq  3-bit S4 − S1: +2.00
+
+=== qwen2.5-1.5b_4bit ===
+fp16  16-bit  75.44%  (n = 1319)
+rtn    4-bit  65.43%  (n = 1319)
+awq  4-bit S1: 68.13 ± 0.99  (draws: 3)
+awq  4-bit S2: 67.25 ± 0.55  (draws: 3)
+awq  4-bit S3: 68.96 ± 1.26  (draws: 5)
+awq  4-bit S4: 68.48 ± 1.55  (draws: 5)
+gptq 4-bit S1: 63.68 ± 0.50  (draws: 3)
+gptq 4-bit S2: 69.30 ± 0.13  (draws: 3)
+gptq 4-bit S3: 69.04 ± 0.35  (draws: 5)
+gptq 4-bit S4: 68.99 ± 0.84  (draws: 5)
+gptq 4-bit S2 − S1: +5.61
+gptq 4-bit S3 − S1: +5.35
+gptq 4-bit S4 − S1: +5.31
+gptq 4-bit S3 − S4 by draw [0.61, 0.53, -0.84, -0.98, 0.91]: mean +0.05, 95% CI (-1.05, +1.15)
+awq  4-bit S2 − S1: -0.88
+awq  4-bit S3 − S1: +0.83
+awq  4-bit S4 − S1: +0.35
+awq  4-bit S3 − S4 by draw [1.36, 1.29, 0.68, -0.91, 0.0]: mean +0.48, 95% CI (-0.70, +1.67)

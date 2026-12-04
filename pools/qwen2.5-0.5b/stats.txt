@@ -1,0 +1,6 @@
+Problems: 2000; samples per problem: 8; temperature 0.8
+Sample accuracy: 56.8% of 16000 samples
+Problems always right: 467; always wrong: 266
+Matched pairs (both a correct and an incorrect answer): 1267
+S3 correct responses:   mean 310, median 301, sd 81 tokens
+S4 incorrect responses: mean 319, median 310, sd 88 tokens

@@ -1,0 +1,4 @@
+vllm==0.33.0
+datasets==4.8.5
+# installed with vllm on Kaggle (one NVIDIA T4): torch==2.14.0, transformers==5.20.2
+matplotlib  # figures/make_figures.py only
