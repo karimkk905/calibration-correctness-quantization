@@ -1,0 +1,17 @@
+date,model,method,bits,source,seed,n,accuracy,truncated,gen_seconds,backend,versions
+2026-11-18 20:53,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S1,0,500,10.4,122,243,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 21:02,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S2,0,500,40.2,30,162,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 21:10,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S3,0,500,43.8,22,137,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 21:18,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S4,0,500,49.8,8,135,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 21:23,Qwen/Qwen2.5-1.5B-Instruct,awq,3,S1,0,500,31.0,51,161,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 21:29,Qwen/Qwen2.5-1.5B-Instruct,awq,3,S2,0,500,33.8,83,181,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 21:34,Qwen/Qwen2.5-1.5B-Instruct,awq,3,S3,0,500,35.0,55,170,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 21:39,Qwen/Qwen2.5-1.5B-Instruct,awq,3,S4,0,500,33.0,77,174,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 21:53,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S3,1,500,45.0,15,129,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 22:01,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S3,2,500,46.0,14,138,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 22:09,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S3,3,500,39.2,16,133,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 22:17,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S3,4,500,51.0,10,129,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 22:26,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S4,1,500,42.2,22,138,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 22:34,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S4,2,500,41.2,29,136,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 22:42,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S4,3,500,42.2,24,141,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-18 22:50,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S4,4,500,46.4,16,135,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2

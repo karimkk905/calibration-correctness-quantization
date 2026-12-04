@@ -1,0 +1,5 @@
+date,model,method,bits,source,seed,n,accuracy,truncated,gen_seconds,backend,versions
+2026-11-13 17:41,Qwen/Qwen2.5-1.5B-Instruct,gptq,3,S1,0,100,7.0,26,158,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-13 17:52,Qwen/Qwen2.5-1.5B-Instruct,rtn,3,-,-,100,4.0,75,114,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-13 17:54,Qwen/Qwen2.5-1.5B-Instruct,rtn,4,-,-,100,63.0,2,80,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
+2026-11-13 18:06,Qwen/Qwen2.5-1.5B-Instruct,gptq,4,S1,0,100,65.0,0,97,vllm,vllm=0.33.0 torch=2.14.0 transformers=5.20.2
